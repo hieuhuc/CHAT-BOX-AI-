@@ -1,0 +1,6 @@
+{
+  "name": "Chatbox AI",
+  "description": "Ứng dụng Chatbox AI hoàn chỉnh, hiện đại với giao diện mượt mà và tích hợp mô hình Gemini 3.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
